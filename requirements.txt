@@ -1,0 +1,7 @@
+torch_geometric>=2.5
+reformer_pytorch>=1.4
+einops
+scikit-learn
+scipy
+pandas
+nilearn

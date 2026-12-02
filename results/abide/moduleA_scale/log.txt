@@ -1,0 +1,202 @@
+device=cuda subjects=635 windows/subject=39 nodes=90 run=P2_pool_learnscale
+repeat 0 fold 0: train 571 val 64 test 64
+repeat 0 fold 0 TEST acc 0.6875 sen 0.6923 spe 0.6842 f1 0.6429 auc 0.6883 rho [0.453, 0.545, 0.754]
+repeat 0 fold 1: train 571 val 64 test 64
+repeat 0 fold 1 TEST acc 0.6562 sen 0.9143 spe 0.3448 f1 0.7442 auc 0.6296 rho [0.465, 0.546, 0.785]
+repeat 0 fold 2: train 571 val 64 test 64
+repeat 0 fold 2 TEST acc 0.6250 sen 0.6538 spe 0.6053 f1 0.5862 auc 0.6296 rho [0.44, 0.568, 0.781]
+repeat 0 fold 3: train 571 val 64 test 64
+repeat 0 fold 3 TEST acc 0.7031 sen 0.8286 spe 0.5517 f1 0.7532 auc 0.6901 rho [0.434, 0.571, 0.808]
+repeat 0 fold 4: train 571 val 64 test 64
+repeat 0 fold 4 TEST acc 0.5938 sen 0.7778 spe 0.4595 f1 0.6176 auc 0.6186 rho [0.427, 0.587, 0.791]
+repeat 0 fold 5: train 572 val 63 test 63
+repeat 0 fold 5 TEST acc 0.6032 sen 0.6207 spe 0.5882 f1 0.5902 auc 0.6045 rho [0.449, 0.564, 0.8]
+repeat 0 fold 6: train 572 val 63 test 63
+repeat 0 fold 6 TEST acc 0.6190 sen 0.7308 spe 0.5405 f1 0.6129 auc 0.6357 rho [0.447, 0.516, 0.776]
+repeat 0 fold 7: train 572 val 63 test 63
+repeat 0 fold 7 TEST acc 0.6667 sen 0.9091 spe 0.4000 f1 0.7407 auc 0.6545 rho [0.422, 0.565, 0.726]
+repeat 0 fold 8: train 572 val 63 test 63
+repeat 0 fold 8 TEST acc 0.6190 sen 0.7308 spe 0.5405 f1 0.6129 auc 0.6357 rho [0.452, 0.533, 0.768]
+repeat 0 fold 9: train 572 val 63 test 63
+repeat 0 fold 9 TEST acc 0.6349 sen 0.6875 spe 0.5806 f1 0.6567 auc 0.6341 rho [0.414, 0.555, 0.791]
+repeat 1 fold 0: train 571 val 64 test 64
+repeat 1 fold 0 TEST acc 0.6719 sen 0.8000 spe 0.5172 f1 0.7273 auc 0.6586 rho [0.432, 0.56, 0.794]
+repeat 1 fold 1: train 571 val 64 test 64
+repeat 1 fold 1 TEST acc 0.6094 sen 0.5806 spe 0.6364 f1 0.5902 auc 0.6085 rho [0.417, 0.508, 0.762]
+repeat 1 fold 2: train 571 val 64 test 64
+repeat 1 fold 2 TEST acc 0.5938 sen 0.5862 spe 0.6000 f1 0.5667 auc 0.5931 rho [0.406, 0.529, 0.756]
+repeat 1 fold 3: train 571 val 64 test 64
+repeat 1 fold 3 TEST acc 0.6719 sen 0.6400 spe 0.6923 f1 0.6038 auc 0.6662 rho [0.426, 0.562, 0.773]
+repeat 1 fold 4: train 571 val 64 test 64
+repeat 1 fold 4 TEST acc 0.5625 sen 0.4400 spe 0.6410 f1 0.4400 auc 0.5405 rho [0.452, 0.563, 0.806]
+repeat 1 fold 5: train 572 val 63 test 63
+repeat 1 fold 5 TEST acc 0.6190 sen 0.6471 spe 0.5862 f1 0.6471 auc 0.6166 rho [0.474, 0.546, 0.72]
+repeat 1 fold 6: train 572 val 63 test 63
+repeat 1 fold 6 TEST acc 0.7143 sen 0.7143 spe 0.7143 f1 0.6897 auc 0.7143 rho [0.43, 0.552, 0.785]
+repeat 1 fold 7: train 572 val 63 test 63
+repeat 1 fold 7 TEST acc 0.6349 sen 0.6071 spe 0.6571 f1 0.5965 auc 0.6321 rho [0.432, 0.509, 0.808]
+repeat 1 fold 8: train 572 val 63 test 63
+repeat 1 fold 8 TEST acc 0.6349 sen 0.4828 spe 0.7647 f1 0.5490 auc 0.6237 rho [0.444, 0.529, 0.805]
+repeat 1 fold 9: train 572 val 63 test 63
+repeat 1 fold 9 TEST acc 0.7460 sen 0.7419 spe 0.7500 f1 0.7419 auc 0.7460 rho [0.425, 0.556, 0.788]
+repeat 2 fold 0: train 571 val 64 test 64
+repeat 2 fold 0 TEST acc 0.6875 sen 0.6897 spe 0.6857 f1 0.6667 auc 0.6877 rho [0.41, 0.568, 0.8]
+repeat 2 fold 1: train 571 val 64 test 64
+repeat 2 fold 1 TEST acc 0.6719 sen 0.9750 spe 0.1667 f1 0.7879 auc 0.5708 rho [0.433, 0.591, 0.794]
+repeat 2 fold 2: train 571 val 64 test 64
+repeat 2 fold 2 TEST acc 0.6094 sen 0.4815 spe 0.7027 f1 0.5098 auc 0.5921 rho [0.443, 0.528, 0.729]
+repeat 2 fold 3: train 571 val 64 test 64
+repeat 2 fold 3 TEST acc 0.6094 sen 0.4444 spe 0.7297 f1 0.4898 auc 0.5871 rho [0.42, 0.534, 0.773]
+repeat 2 fold 4: train 571 val 64 test 64
+repeat 2 fold 4 TEST acc 0.6562 sen 0.6000 spe 0.6923 f1 0.5769 auc 0.6462 rho [0.46, 0.564, 0.79]
+repeat 2 fold 5: train 572 val 63 test 63
+repeat 2 fold 5 TEST acc 0.7302 sen 0.8148 spe 0.6667 f1 0.7213 auc 0.7407 rho [0.429, 0.571, 0.79]
+repeat 2 fold 6: train 572 val 63 test 63
+repeat 2 fold 6 TEST acc 0.6984 sen 0.6875 spe 0.7097 f1 0.6984 auc 0.6986 rho [0.424, 0.578, 0.812]
+repeat 2 fold 7: train 572 val 63 test 63
+repeat 2 fold 7 TEST acc 0.6032 sen 0.9286 spe 0.3429 f1 0.6753 auc 0.6357 rho [0.416, 0.577, 0.784]
+repeat 2 fold 8: train 572 val 63 test 63
+repeat 2 fold 8 TEST acc 0.5714 sen 0.7188 spe 0.4194 f1 0.6301 auc 0.5691 rho [0.446, 0.564, 0.79]
+repeat 2 fold 9: train 572 val 63 test 63
+repeat 2 fold 9 TEST acc 0.6349 sen 0.4643 spe 0.7714 f1 0.5306 auc 0.6179 rho [0.418, 0.55, 0.723]
+repeat 3 fold 0: train 571 val 64 test 64
+repeat 3 fold 0 TEST acc 0.6719 sen 0.7368 spe 0.5769 f1 0.7273 auc 0.6569 rho [0.427, 0.539, 0.768]
+repeat 3 fold 1: train 571 val 64 test 64
+repeat 3 fold 1 TEST acc 0.6875 sen 0.7143 spe 0.6667 f1 0.6667 auc 0.6905 rho [0.422, 0.493, 0.846]
+repeat 3 fold 2: train 571 val 64 test 64
+repeat 3 fold 2 TEST acc 0.5781 sen 0.8621 spe 0.3429 f1 0.6494 auc 0.6025 rho [0.45, 0.58, 0.764]
+repeat 3 fold 3: train 571 val 64 test 64
+repeat 3 fold 3 TEST acc 0.7031 sen 0.7241 spe 0.6857 f1 0.6885 auc 0.7049 rho [0.415, 0.582, 0.764]
+repeat 3 fold 4: train 571 val 64 test 64
+repeat 3 fold 4 TEST acc 0.5625 sen 0.8148 spe 0.3784 f1 0.6111 auc 0.5966 rho [0.423, 0.593, 0.807]
+repeat 3 fold 5: train 572 val 63 test 63
+repeat 3 fold 5 TEST acc 0.5714 sen 0.9375 spe 0.1935 f1 0.6897 auc 0.5655 rho [0.437, 0.607, 0.795]
+repeat 3 fold 6: train 572 val 63 test 63
+repeat 3 fold 6 TEST acc 0.6349 sen 0.8966 spe 0.4118 f1 0.6933 auc 0.6542 rho [0.442, 0.577, 0.79]
+repeat 3 fold 7: train 572 val 63 test 63
+repeat 3 fold 7 TEST acc 0.5873 sen 0.7941 spe 0.3448 f1 0.6750 auc 0.5695 rho [0.413, 0.549, 0.8]
+repeat 3 fold 8: train 572 val 63 test 63
+repeat 3 fold 8 TEST acc 0.6825 sen 0.6071 spe 0.7429 f1 0.6296 auc 0.6750 rho [0.447, 0.547, 0.736]
+repeat 3 fold 9: train 572 val 63 test 63
+repeat 3 fold 9 TEST acc 0.5714 sen 0.9048 spe 0.4048 f1 0.5846 auc 0.6548 rho [0.434, 0.587, 0.761]
+repeat 4 fold 0: train 571 val 64 test 64
+repeat 4 fold 0 TEST acc 0.6875 sen 0.5172 spe 0.8286 f1 0.6000 auc 0.6729 rho [0.417, 0.559, 0.787]
+repeat 4 fold 1: train 571 val 64 test 64
+repeat 4 fold 1 TEST acc 0.6719 sen 0.6538 spe 0.6842 f1 0.6182 auc 0.6690 rho [0.458, 0.554, 0.734]
+repeat 4 fold 2: train 571 val 64 test 64
+repeat 4 fold 2 TEST acc 0.6406 sen 0.7812 spe 0.5000 f1 0.6849 auc 0.6406 rho [0.43, 0.581, 0.771]
+repeat 4 fold 3: train 571 val 64 test 64
+repeat 4 fold 3 TEST acc 0.6875 sen 0.7000 spe 0.6765 f1 0.6774 auc 0.6882 rho [0.485, 0.534, 0.789]
+repeat 4 fold 4: train 571 val 64 test 64
+repeat 4 fold 4 TEST acc 0.6719 sen 0.5517 spe 0.7714 f1 0.6038 auc 0.6616 rho [0.419, 0.49, 0.813]
+repeat 4 fold 5: train 572 val 63 test 63
+repeat 4 fold 5 TEST acc 0.6349 sen 0.7500 spe 0.5429 f1 0.6462 auc 0.6464 rho [0.422, 0.553, 0.79]
+repeat 4 fold 6: train 572 val 63 test 63
+repeat 4 fold 6 TEST acc 0.5714 sen 0.7143 spe 0.4571 f1 0.5970 auc 0.5857 rho [0.412, 0.596, 0.813]
+repeat 4 fold 7: train 572 val 63 test 63
+repeat 4 fold 7 TEST acc 0.6032 sen 0.8824 spe 0.2759 f1 0.7059 auc 0.5791 rho [0.437, 0.562, 0.78]
+repeat 4 fold 8: train 572 val 63 test 63
+repeat 4 fold 8 TEST acc 0.6667 sen 0.8000 spe 0.5455 f1 0.6957 auc 0.6727 rho [0.442, 0.577, 0.792]
+repeat 4 fold 9: train 572 val 63 test 63
+repeat 4 fold 9 TEST acc 0.7302 sen 0.8276 spe 0.6471 f1 0.7385 auc 0.7373 rho [0.433, 0.595, 0.802]
+repeat 5 fold 0: train 571 val 64 test 64
+repeat 5 fold 0 TEST acc 0.6406 sen 0.7500 spe 0.5909 f1 0.5660 auc 0.6705 rho [0.454, 0.561, 0.784]
+repeat 5 fold 1: train 571 val 64 test 64
+repeat 5 fold 1 TEST acc 0.6406 sen 0.7353 spe 0.5333 f1 0.6849 auc 0.6343 rho [0.42, 0.552, 0.764]
+repeat 5 fold 2: train 571 val 64 test 64
+repeat 5 fold 2 TEST acc 0.4844 sen 0.8438 spe 0.1250 f1 0.6207 auc 0.4844 rho [0.389, 0.617, 0.811]
+repeat 5 fold 3: train 571 val 64 test 64
+repeat 5 fold 3 TEST acc 0.7344 sen 0.5769 spe 0.8421 f1 0.6383 auc 0.7095 rho [0.408, 0.537, 0.664]
+repeat 5 fold 4: train 571 val 64 test 64
+repeat 5 fold 4 TEST acc 0.6250 sen 0.6786 spe 0.5833 f1 0.6129 auc 0.6310 rho [0.436, 0.569, 0.777]
+repeat 5 fold 5: train 572 val 63 test 63
+repeat 5 fold 5 TEST acc 0.5873 sen 0.8387 spe 0.3438 f1 0.6667 auc 0.5912 rho [0.431, 0.565, 0.786]
+repeat 5 fold 6: train 572 val 63 test 63
+repeat 5 fold 6 TEST acc 0.5397 sen 0.7333 spe 0.3636 f1 0.6027 auc 0.5485 rho [0.425, 0.574, 0.805]
+repeat 5 fold 7: train 572 val 63 test 63
+repeat 5 fold 7 TEST acc 0.7460 sen 0.9310 spe 0.5882 f1 0.7714 auc 0.7596 rho [0.433, 0.561, 0.809]
+repeat 5 fold 8: train 572 val 63 test 63
+repeat 5 fold 8 TEST acc 0.5714 sen 0.6667 spe 0.5000 f1 0.5714 auc 0.5833 rho [0.446, 0.558, 0.796]
+repeat 5 fold 9: train 572 val 63 test 63
+repeat 5 fold 9 TEST acc 0.6667 sen 0.8947 spe 0.3200 f1 0.7640 auc 0.6074 rho [0.432, 0.571, 0.779]
+repeat 6 fold 0: train 571 val 64 test 64
+repeat 6 fold 0 TEST acc 0.6719 sen 0.8571 spe 0.4483 f1 0.7407 auc 0.6527 rho [0.418, 0.519, 0.775]
+repeat 6 fold 1: train 571 val 64 test 64
+repeat 6 fold 1 TEST acc 0.7656 sen 0.5200 spe 0.9231 f1 0.6341 auc 0.7215 rho [0.443, 0.518, 0.73]
+repeat 6 fold 2: train 571 val 64 test 64
+repeat 6 fold 2 TEST acc 0.6094 sen 0.5385 spe 0.6579 f1 0.5283 auc 0.5982 rho [0.426, 0.521, 0.793]
+repeat 6 fold 3: train 571 val 64 test 64
+repeat 6 fold 3 TEST acc 0.5312 sen 0.7241 spe 0.3714 f1 0.5833 auc 0.5478 rho [0.443, 0.57, 0.783]
+repeat 6 fold 4: train 571 val 64 test 64
+repeat 6 fold 4 TEST acc 0.6562 sen 0.7895 spe 0.4615 f1 0.7317 auc 0.6255 rho [0.443, 0.554, 0.789]
+repeat 6 fold 5: train 572 val 63 test 63
+repeat 6 fold 5 TEST acc 0.6667 sen 0.5909 spe 0.7073 f1 0.5532 auc 0.6491 rho [0.417, 0.548, 0.774]
+repeat 6 fold 6: train 572 val 63 test 63
+repeat 6 fold 6 TEST acc 0.6190 sen 0.5806 spe 0.6562 f1 0.6000 auc 0.6184 rho [0.42, 0.571, 0.819]
+repeat 6 fold 7: train 572 val 63 test 63
+repeat 6 fold 7 TEST acc 0.6032 sen 0.4333 spe 0.7576 f1 0.5098 auc 0.5955 rho [0.44, 0.526, 0.777]
+repeat 6 fold 8: train 572 val 63 test 63
+repeat 6 fold 8 TEST acc 0.5873 sen 0.5926 spe 0.5833 f1 0.5517 auc 0.5880 rho [0.414, 0.592, 0.802]
+repeat 6 fold 9: train 572 val 63 test 63
+repeat 6 fold 9 TEST acc 0.6667 sen 0.9062 spe 0.4194 f1 0.7342 auc 0.6628 rho [0.423, 0.565, 0.774]
+repeat 7 fold 0: train 571 val 64 test 64
+repeat 7 fold 0 TEST acc 0.7031 sen 0.7500 spe 0.6562 f1 0.7164 auc 0.7031 rho [0.451, 0.569, 0.796]
+repeat 7 fold 1: train 571 val 64 test 64
+repeat 7 fold 1 TEST acc 0.7031 sen 0.8214 spe 0.6111 f1 0.7077 auc 0.7163 rho [0.451, 0.567, 0.808]
+repeat 7 fold 2: train 571 val 64 test 64
+repeat 7 fold 2 TEST acc 0.6094 sen 0.9143 spe 0.2414 f1 0.7191 auc 0.5778 rho [0.445, 0.549, 0.775]
+repeat 7 fold 3: train 571 val 64 test 64
+repeat 7 fold 3 TEST acc 0.7344 sen 0.6667 spe 0.7838 f1 0.6792 auc 0.7252 rho [0.459, 0.527, 0.757]
+repeat 7 fold 4: train 571 val 64 test 64
+repeat 7 fold 4 TEST acc 0.6250 sen 0.5517 spe 0.6857 f1 0.5714 auc 0.6187 rho [0.411, 0.531, 0.703]
+repeat 7 fold 5: train 572 val 63 test 63
+repeat 7 fold 5 TEST acc 0.6825 sen 0.5517 spe 0.7941 f1 0.6154 auc 0.6729 rho [0.435, 0.539, 0.713]
+repeat 7 fold 6: train 572 val 63 test 63
+repeat 7 fold 6 TEST acc 0.6349 sen 0.4643 spe 0.7714 f1 0.5306 auc 0.6179 rho [0.416, 0.513, 0.792]
+repeat 7 fold 7: train 572 val 63 test 63
+repeat 7 fold 7 TEST acc 0.6984 sen 0.4615 spe 0.8649 f1 0.5581 auc 0.6632 rho [0.436, 0.537, 0.787]
+repeat 7 fold 8: train 572 val 63 test 63
+repeat 7 fold 8 TEST acc 0.6190 sen 0.9000 spe 0.3636 f1 0.6923 auc 0.6318 rho [0.441, 0.593, 0.785]
+repeat 7 fold 9: train 572 val 63 test 63
+repeat 7 fold 9 TEST acc 0.5397 sen 0.7419 spe 0.3438 f1 0.6133 auc 0.5428 rho [0.437, 0.542, 0.778]
+repeat 8 fold 0: train 571 val 64 test 64
+repeat 8 fold 0 TEST acc 0.6719 sen 0.8485 spe 0.4839 f1 0.7273 auc 0.6662 rho [0.436, 0.551, 0.786]
+repeat 8 fold 1: train 571 val 64 test 64
+repeat 8 fold 1 TEST acc 0.6094 sen 0.5600 spe 0.6410 f1 0.5283 auc 0.6005 rho [0.422, 0.536, 0.679]
+repeat 8 fold 2: train 571 val 64 test 64
+repeat 8 fold 2 TEST acc 0.6875 sen 0.8718 spe 0.4000 f1 0.7727 auc 0.6359 rho [0.435, 0.533, 0.795]
+repeat 8 fold 3: train 571 val 64 test 64
+repeat 8 fold 3 TEST acc 0.5469 sen 0.8400 spe 0.3590 f1 0.5915 auc 0.5995 rho [0.446, 0.589, 0.806]
+repeat 8 fold 4: train 571 val 64 test 64
+repeat 8 fold 4 TEST acc 0.6406 sen 0.5385 spe 0.7105 f1 0.5490 auc 0.6245 rho [0.441, 0.522, 0.777]
+repeat 8 fold 5: train 572 val 63 test 63
+repeat 8 fold 5 TEST acc 0.6667 sen 0.8276 spe 0.5294 f1 0.6957 auc 0.6785 rho [0.434, 0.582, 0.811]
+repeat 8 fold 6: train 572 val 63 test 63
+repeat 8 fold 6 TEST acc 0.6349 sen 0.8571 spe 0.4571 f1 0.6761 auc 0.6571 rho [0.427, 0.597, 0.807]
+repeat 8 fold 7: train 572 val 63 test 63
+repeat 8 fold 7 TEST acc 0.5556 sen 0.7241 spe 0.4118 f1 0.6000 auc 0.5680 rho [0.445, 0.566, 0.805]
+repeat 8 fold 8: train 572 val 63 test 63
+repeat 8 fold 8 TEST acc 0.6349 sen 0.9600 spe 0.4211 f1 0.6761 auc 0.6905 rho [0.437, 0.571, 0.782]
+repeat 8 fold 9: train 572 val 63 test 63
+repeat 8 fold 9 TEST acc 0.7302 sen 0.9167 spe 0.4815 f1 0.7952 auc 0.6991 rho [0.42, 0.572, 0.796]
+repeat 9 fold 0: train 571 val 64 test 64
+repeat 9 fold 0 TEST acc 0.6562 sen 0.5000 spe 0.7941 f1 0.5769 auc 0.6471 rho [0.44, 0.546, 0.799]
+repeat 9 fold 1: train 571 val 64 test 64
+repeat 9 fold 1 TEST acc 0.5156 sen 0.7941 spe 0.2000 f1 0.6353 auc 0.4971 rho [0.441, 0.562, 0.771]
+repeat 9 fold 2: train 571 val 64 test 64
+repeat 9 fold 2 TEST acc 0.6719 sen 0.6452 spe 0.6970 f1 0.6557 auc 0.6711 rho [0.45, 0.569, 0.765]
+repeat 9 fold 3: train 571 val 64 test 64
+repeat 9 fold 3 TEST acc 0.6250 sen 0.6087 spe 0.6341 f1 0.5385 auc 0.6214 rho [0.445, 0.587, 0.805]
+repeat 9 fold 4: train 571 val 64 test 64
+repeat 9 fold 4 TEST acc 0.6250 sen 0.4615 spe 0.7368 f1 0.5000 auc 0.5992 rho [0.405, 0.559, 0.784]
+repeat 9 fold 5: train 572 val 63 test 63
+repeat 9 fold 5 TEST acc 0.7143 sen 0.7308 spe 0.7027 f1 0.6786 auc 0.7167 rho [0.418, 0.58, 0.765]
+repeat 9 fold 6: train 572 val 63 test 63
+repeat 9 fold 6 TEST acc 0.5714 sen 0.8529 spe 0.2414 f1 0.6824 auc 0.5472 rho [0.438, 0.517, 0.765]
+repeat 9 fold 7: train 572 val 63 test 63
+repeat 9 fold 7 TEST acc 0.5873 sen 0.8788 spe 0.2667 f1 0.6905 auc 0.5727 rho [0.458, 0.563, 0.794]
+repeat 9 fold 8: train 572 val 63 test 63
+repeat 9 fold 8 TEST acc 0.6508 sen 0.4615 spe 0.7838 f1 0.5217 auc 0.6227 rho [0.409, 0.544, 0.736]
+repeat 9 fold 9: train 572 val 63 test 63
+repeat 9 fold 9 TEST acc 0.6984 sen 0.6875 spe 0.7097 f1 0.6984 auc 0.6986 rho [0.452, 0.564, 0.789]
+SUMMARY {"acc": [0.6401339285714286, 0.05575905389200287], "sen": [0.7133153402490555, 0.14416431743783878], "spe": [0.5597310822172633, 0.17581624651710176], "f1": [0.6403884815573262, 0.0752122301654742], "auc": [0.6365232112331594, 0.05405740482020669], "rho_mean": [0.43345448464155195, 0.5567234879732132, 0.7796177327632904], "n_folds_run": 100}
