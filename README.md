@@ -55,3 +55,102 @@ Results and per-fold JSONS can be found for all my run in the results folder, sp
 
 `python summarize.py results/` prints the table summarizing all the results
 `rho_per_subject` can compare the learned ratio between patients and controls.
+
+
+## 5. Commands for every run in the paper
+
+All runs assume `COMMON` is set as above. Flags that override `COMMON` (`--temporal`) come after `$COMMON`.
+
+### ABIDE replication (230 timepoints)
+
+```bash
+# MSSTAN, L = 230
+sbatch run_experiments.sh abide230.pt abide_t230/msstan $COMMON
+```
+
+### ABIDE: pooling (Reformer temporal attention)
+
+```bash
+# MSSTAN baseline
+sbatch run_experiments.sh abide176.pt abide/msstan $COMMON
+# TopKPool
+sbatch run_experiments.sh abide176.pt abide/pool_topk --pool topk $COMMON
+# SAGPool
+sbatch run_experiments.sh abide176.pt abide/pool_sag --pool sag $COMMON
+# ASAP
+sbatch run_experiments.sh abide176.pt abide/pool_asap --pool asap $COMMON
+# Module A, per scale
+sbatch run_experiments.sh abide176.pt abide/moduleA_scale --pool learnable --rho_mode scale $COMMON
+# Module A, per subject
+sbatch run_experiments.sh abide176.pt abide/moduleA_subject --pool learnable --rho_mode subject --save_regions $COMMON
+```
+
+### ABIDE: temporal attention (MSSTAN pooling)
+
+```bash
+# Full attention
+sbatch run_experiments.sh abide176.pt abide/temporal_full $COMMON --temporal full
+# Soft LSH on pooled features
+sbatch run_experiments.sh abide176.pt abide/temporal_softlsh $COMMON --temporal featlsh
+# Module B
+sbatch run_experiments.sh abide176.pt abide/moduleB $COMMON --temporal topolsh
+```
+
+### ABIDE: combinations
+
+```bash
+# SAGPool + soft LSH
+sbatch run_experiments.sh abide176.pt abide/sag_softlsh --pool sag $COMMON --temporal featlsh
+# SAGPool + Module B
+sbatch run_experiments.sh abide176.pt abide/sag_moduleB --pool sag $COMMON --temporal topolsh
+# Module A (per subject) + Module B
+sbatch run_experiments.sh abide176.pt abide/moduleA_moduleB --pool learnable --rho_mode subject --save_regions $COMMON --temporal topolsh
+```
+
+### ADHD-200: pooling (Reformer temporal attention)
+
+```bash
+# MSSTAN baseline
+sbatch run_experiments.sh adhd172.pt adhd/msstan $COMMON
+# TopKPool
+sbatch run_experiments.sh adhd172.pt adhd/pool_topk --pool topk $COMMON
+# SAGPool
+sbatch run_experiments.sh adhd172.pt adhd/pool_sag --pool sag $COMMON
+# ASAP
+sbatch run_experiments.sh adhd172.pt adhd/pool_asap --pool asap $COMMON
+# Module A, per scale
+sbatch run_experiments.sh adhd172.pt adhd/moduleA_scale --pool learnable --rho_mode scale $COMMON
+# Module A, per subject
+sbatch run_experiments.sh adhd172.pt adhd/moduleA_subject --pool learnable --rho_mode subject --save_regions $COMMON
+```
+
+### ADHD-200: temporal attention (MSSTAN pooling)
+
+```bash
+# Full attention
+sbatch run_experiments.sh adhd172.pt adhd/temporal_full $COMMON --temporal full
+# Soft LSH on pooled features
+sbatch run_experiments.sh adhd172.pt adhd/temporal_softlsh $COMMON --temporal featlsh
+# Module B
+sbatch run_experiments.sh adhd172.pt adhd/moduleB $COMMON --temporal topolsh
+```
+
+### ADHD-200: combinations
+
+```bash
+# SAGPool + soft LSH
+sbatch run_experiments.sh adhd172.pt adhd/sag_softlsh --pool sag $COMMON --temporal featlsh
+# SAGPool + Module B
+sbatch run_experiments.sh adhd172.pt adhd/sag_moduleB --pool sag $COMMON --temporal topolsh
+# Module A (per subject) + Module B
+sbatch run_experiments.sh adhd172.pt adhd/moduleA_moduleB --pool learnable --rho_mode subject --save_regions $COMMON --temporal topolsh
+```
+
+### Static baseline (CPU, no SLURM needed)
+
+```bash
+# Static FC + logistic regression, ABIDE
+python static_baseline.py --data abide176.pt --split kfold --auc_from pred --repeats 10 --csv results/static_abide.csv
+# Static FC + logistic regression, ADHD-200
+python static_baseline.py --data adhd172.pt --split kfold --auc_from pred --repeats 10 --csv results/static_adhd.csv
+```
